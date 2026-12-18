@@ -1,0 +1,20 @@
+run,changed_hyperparam,learning_rate,num_generations,temperature,beta,max_steps,lora_r,val_reward
+run0,no training,5e-06,8,0.9,0.0,10,16,0.3074
+run1,baseline GRPO,5e-06,8,0.9,0.0,10,16,0.2926
+run2,learning_rate=1e-5,1e-05,8,0.9,0.0,10,16,0.2815
+run3,num_generations=16,5e-06,16,0.9,0.0,10,16,0.3074
+run4,temperature=1.1,5e-06,8,1.1,0.0,10,16,0.3074
+run5,lora_r=32,5e-06,8,0.9,0.0,10,32,0.2741
+run0,no training,5e-06,8,0.9,0.0,10,16,0.3111
+run0,no training,5e-06,8,0.9,0.0,10,16,0.3111
+run1,baseline GRPO,5e-06,8,0.9,0.0,10,16,0.2889
+run2,learning_rate=1e-5,1e-05,8,0.9,0.0,10,16,0.2815
+run3,num_generations=16,5e-06,16,0.9,0.0,10,16,0.3037
+run4,temperature=1.1,5e-06,8,1.1,0.0,10,16,0.3074
+run5,lora_r=32,5e-06,8,0.9,0.0,10,32,0.2741
+run0,no training,5e-06,8,0.9,0.0,150,16,0.3074
+run1,baseline GRPO,5e-06,8,0.9,0.0,150,16,0.2889
+run2,learning_rate=1e-5,1e-05,8,0.9,0.0,150,16,0.3778
+run3,num_generations=16,5e-06,16,0.9,0.0,150,16,0.363
+run4,temperature=1.1,5e-06,8,1.1,0.0,150,16,0.3481
+run5,lora_r=32,5e-06,8,0.9,0.0,150,32,0.3148
